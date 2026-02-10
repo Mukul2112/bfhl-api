@@ -1,0 +1,27 @@
+{
+  "name": "bfhl-api",
+  "version": "1.0.0",
+  "description": "Production-ready REST API for Chitkara University Qualifier",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "rest-api",
+    "express",
+    "nodejs"
+  ],
+  "author": "Mukul Singla",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
